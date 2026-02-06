@@ -8,7 +8,7 @@ RUN mvn -f /home/app/pom.xml clean package
 
 FROM eclipse-temurin:17-jdk-jammy
 VOLUME /tmp
-EXPOSE 8000
+EXPOSE 8020
 COPY --from=build /home/app/target/*.jar app.jar
 ENTRYPOINT ["sh","-c","java -jar /app.jar"]
 
